@@ -1,0 +1,5 @@
+sch.c:12:6:SCH_Init	16	static
+sch.c:20:15:SCH_Add_Task	32	static
+sch.c:39:6:SCH_Update	4	static
+sch.c:43:9:SCH_Delete_Task	16	static
+sch.c:55:6:SCH_Dispatch_Tasks	16	static
